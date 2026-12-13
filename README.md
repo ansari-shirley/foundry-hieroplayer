@@ -123,3 +123,4 @@ No. Proxies go to the cache folder set in Project Settings > Proxy Media, which 
 Foundry Hieroplayer is a product of Foundry, and Foundry and Hieroplayer are trademarks of their respective owner. Windows is a trademark of Microsoft Corporation. Feature names and dialog labels may differ between releases; check the release notes for your installed version.
 
 <!-- m:83c0cc2fe1 -->
+
